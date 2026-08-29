@@ -1,0 +1,20 @@
+{
+  "ItemType": 1,
+  "Id": 7890,
+  "Name": "Leech",
+  "DisplayCategory": 5,
+  "ComponentStatsId": 2,
+  "Faction": 9,
+  "Icon": "hangar1.png",
+  "Color": "#D90007",
+  "Layout": "0000000000000000000000000000000000000000000000000",
+  "CellType": "\u0000",
+  "DroneBayId": 1,
+  "DroneId": 88,
+  "PossibleModifications": [
+    17,
+    18,
+    20,
+    19
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "ItemType": 11,
+  "Id": 985454,
+  "Type": 1,
+  "ArmorPoints": 5.0,
+  "EnergyPoints": 2.0,
+  "EnergyRechargeRate": 0.5,
+  "ShieldPoints": 5.0,
+  "Weight": 80.0
+}

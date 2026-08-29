@@ -1,0 +1,17 @@
+{
+  "ItemType": 1,
+  "Id": 18188,
+  "Name": "$Prozin_armor",
+  "DisplayCategory": 2,
+  "Availability": 1,
+  "ComponentStatsId": 18188,
+  "Faction": 555,
+  "Level": 30,
+  "Icon": "216_20251113165343.png",
+  "Layout": "1111",
+  "CellType": "1",
+  "PossibleModifications": [
+    1,
+    3
+  ]
+}

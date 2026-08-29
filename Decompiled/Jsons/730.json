@@ -1,0 +1,17 @@
+{
+  "ItemType": 1,
+  "Id": 789434894,
+  "Name": "$360DegreeTargetin System",
+  "DisplayCategory": 6,
+  "Availability": 3,
+  "ComponentStatsId": 789434894,
+  "Level": 200,
+  "Icon": "TargetingUnit",
+  "Color": "#3D77C1",
+  "Layout": "1",
+  "CellType": "4",
+  "PossibleModifications": [
+    1,
+    2
+  ]
+}

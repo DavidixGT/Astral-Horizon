@@ -1,0 +1,13 @@
+{
+  "ItemType": 4,
+  "Id": 393933,
+  "DamageType": 2,
+  "Size": 9.0,
+  "AreaOfEffect": 9.0,
+  "Damage": 5.0,
+  "Velocity": 5.0,
+  "LifeTime": 1E+08,
+  "Color": "#AC52A3",
+  "FireSound": "*flux_2",
+  "BulletPrefab": "EnergyField2"
+}

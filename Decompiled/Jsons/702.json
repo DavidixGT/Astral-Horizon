@@ -1,0 +1,19 @@
+{
+  "ItemType": 1,
+  "Id": 975957,
+  "Name": "$Combustion_drive",
+  "DisplayCategory": 4,
+  "Availability": 2,
+  "ComponentStatsId": 975957,
+  "Faction": 555,
+  "Level": 100,
+  "Icon": "engine2",
+  "Color": "#00BBFF",
+  "Layout": "1111",
+  "CellType": "5",
+  "PossibleModifications": [
+    1,
+    11,
+    12
+  ]
+}

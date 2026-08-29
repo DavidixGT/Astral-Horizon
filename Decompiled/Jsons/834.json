@@ -1,0 +1,17 @@
+{
+  "ItemType": 1,
+  "Id": 4010,
+  "Name": "$WoodPlank",
+  "DisplayCategory": 2,
+  "Availability": 1,
+  "ComponentStatsId": 4011,
+  "Faction": 4,
+  "Level": 10,
+  "Icon": "wood.png",
+  "Layout": "1",
+  "CellType": "1",
+  "PossibleModifications": [
+    1,
+    3
+  ]
+}

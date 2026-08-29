@@ -1,0 +1,72 @@
+{
+  "ItemType": 25,
+  "Id": 249320,
+  "Body": {
+    "Size": 2.0,
+    "Length": 5.0,
+    "Velocity": 60.0,
+    "Range": 30.0,
+    "Color": "#7CC935",
+    "BulletPrefab": 5,
+    "EnergyCost": 10.0
+  },
+  "Triggers": [
+    {
+      "Condition": 3,
+      "EffectType": 2,
+      "Ammunition": 115,
+      "Color": "#C65938",
+      "Size": 5.0
+    },
+    {
+      "Condition": 3,
+      "EffectType": 1,
+      "VisualEffect": 15,
+      "Color": "#AAE31B",
+      "Size": 2.0,
+      "Lifetime": 0.5
+    },
+    {
+      "Condition": 3,
+      "EffectType": 2,
+      "Ammunition": 121,
+      "Color": "#A2755C",
+      "Size": 1.9
+    },
+    {
+      "Condition": 3,
+      "EffectType": 2,
+      "Ammunition": 115,
+      "Color": "#BEFA04",
+      "Size": 2.0
+    },
+    {
+      "Condition": 5,
+      "EffectType": 1,
+      "VisualEffect": 1,
+      "Color": "#C56639",
+      "Size": 3.0,
+      "Lifetime": 0.2
+    },
+    {
+      "Condition": 5,
+      "EffectType": 2,
+      "Ammunition": 115,
+      "Color": "#CD8031",
+      "Size": 2.0
+    }
+  ],
+  "Effects": [
+    {
+      "DamageType": 3,
+      "Power": 29.5
+    },
+    {
+      "Power": 15.0
+    },
+    {
+      "Type": 5,
+      "Power": 1.0
+    }
+  ]
+}

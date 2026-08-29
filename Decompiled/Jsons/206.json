@@ -1,0 +1,14 @@
+{
+  "ItemType": 4,
+  "Id": 6589,
+  "DamageType": 1,
+  "Size": 60.5,
+  "AreaOfEffect": 6.5,
+  "Damage": 20.0,
+  "Range": 60.0,
+  "Velocity": 60.0,
+  "LifeTime": 6.0,
+  "IgnoresShipVelocity": true,
+  "EnergyCost": 2.0,
+  "Color": "#85F8FE"
+}

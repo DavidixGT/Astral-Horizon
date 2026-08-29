@@ -1,0 +1,34 @@
+{
+  "ItemType": 25,
+  "Id": 1022,
+  "Body": {
+    "Size": 1.0,
+    "Velocity": 0.001,
+    "Lifetime": 0.01
+  },
+  "Triggers": [
+    {
+      "Condition": 1,
+      "EffectType": 1,
+      "VisualEffect": 1021,
+      "Color": "#00000000",
+      "Size": 2.0,
+      "Lifetime": 1.0
+    },
+    {
+      "Condition": 1,
+      "EffectType": 1,
+      "VisualEffect": 1022,
+      "Color": "#00000000",
+      "Size": 2.0,
+      "Lifetime": 1.0
+    },
+    {
+      "Condition": 5,
+      "EffectType": 2,
+      "Ammunition": 1022,
+      "Color": "#00000000",
+      "MaxNestingLevel": 50
+    }
+  ]
+}

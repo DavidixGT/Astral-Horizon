@@ -1,0 +1,35 @@
+{
+  "ItemType": 6,
+  "Id": 465555,
+  "Name": "Charge",
+  "Faction": 555,
+  "IconImage": "bf_fr.png",
+  "IconScale": 1.5,
+  "ModelImage": "BF_frigate.png",
+  "ModelScale": 1.5,
+  "EngineColor": "#1685E8",
+  "Engines": [
+    {
+      "Position": {
+        "x": -0.27
+      },
+      "Size": 0.4
+    }
+  ],
+  "Layout": "0000000000000004440000000044400000033333330000333333300033333333300033555330000005550000000000000000000000000000000000000",
+  "Barrels": [
+    {
+      "Position": {
+        "x": 0.45
+      },
+      "AutoAimingArc": 0.1
+    }
+  ],
+  "Features": {
+    "EnergyResistance": 0.5,
+    "ShipWeightBonus": -0.3,
+    "EquipmentWeightBonus": -0.3,
+    "VelocityBonus": 0.2,
+    "TurnRateBonus": 0.2
+  }
+}

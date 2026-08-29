@@ -1,0 +1,9 @@
+{
+  "ItemType": 3,
+  "Id": 1016,
+  "WeaponClass": 2,
+  "ActivationType": 1,
+  "ShotSound": "*chargelaser1",
+  "ShotEffectPrefab": "OrbAdditive",
+  "ControlButtonIcon": "controls_laser"
+}

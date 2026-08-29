@@ -1,0 +1,12 @@
+{
+  "ItemType": 10,
+  "Id": 232740,
+  "ItemId": 232740,
+  "Faction": 1212,
+  "Price": 15,
+  "Hidden": true,
+  "Dependencies": [
+    232739
+  ],
+  "CustomCraftingLevel": 200
+}

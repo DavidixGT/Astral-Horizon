@@ -1,0 +1,33 @@
+{
+  "ItemType": 6,
+  "Id": 4065,
+  "Name": "Lux",
+  "Faction": 9,
+  "IconImage": "smol.png",
+  "IconScale": 0.5,
+  "ModelImage": "smol.png",
+  "ModelScale": 1.0,
+  "EngineColor": "#4CFFFFFF",
+  "Layout": "000000000000000000000111000000131000000131000000121000043121340443525344043555340",
+  "Barrels": [
+    {
+      "Position": {
+        "x": -0.75,
+        "y": 0.7125
+      },
+      "WeaponClass": "L"
+    },
+    {
+      "Position": {
+        "x": -0.75,
+        "y": -0.7125
+      },
+      "WeaponClass": "C"
+    }
+  ],
+  "EnginePosition": {
+    "x": -1.0
+  },
+  "EngineSize": 0.07,
+  "BuiltinDevices": []
+}

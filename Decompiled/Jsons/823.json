@@ -1,0 +1,18 @@
+{
+  "ItemType": 1,
+  "Id": 23458,
+  "Name": "$Large_Thorium_capacitor",
+  "DisplayCategory": 3,
+  "Availability": 2,
+  "ComponentStatsId": 23458,
+  "Faction": 123,
+  "Level": 210,
+  "Icon": "ion_fuelcell_l.png",
+  "Color": "#48B671",
+  "Layout": "111111111",
+  "CellType": "\u0000",
+  "PossibleModifications": [
+    1,
+    9
+  ]
+}

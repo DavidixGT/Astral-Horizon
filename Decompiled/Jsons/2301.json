@@ -1,0 +1,14 @@
+{
+  "ItemType": 3,
+  "Id": 37343,
+  "WeaponClass": 5,
+  "FireRate": 0.35,
+  "Spread": 0.1,
+  "ActivationType": 1,
+  "ShotSound": "explosion_03",
+  "ChargeSound": "launch_03",
+  "ShotEffectPrefab": "FlashAdditive",
+  "VisualEffect": 16,
+  "EffectSize": 1.9,
+  "ControlButtonIcon": "controls_shot"
+}

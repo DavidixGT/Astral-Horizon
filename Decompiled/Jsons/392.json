@@ -1,0 +1,18 @@
+{
+  "ItemType": 1,
+  "Id": 595959,
+  "Name": "$Energycostreducer",
+  "DisplayCategory": 6,
+  "Availability": 2,
+  "ComponentStatsId": 5925822,
+  "Faction": 7,
+  "Level": 120,
+  "Icon": "focus1",
+  "Color": "#0C3512",
+  "Layout": "1",
+  "CellType": "2",
+  "PossibleModifications": [
+    1,
+    2
+  ]
+}

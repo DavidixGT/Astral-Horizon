@@ -1,0 +1,15 @@
+{
+  "ItemType": 1,
+  "Id": 456735,
+  "Name": "$LargeNanofiberstructure",
+  "Availability": 1,
+  "ComponentStatsId": 456735,
+  "Level": 10,
+  "Icon": "6_20230710211034.png",
+  "Color": "#C0FFC0",
+  "Layout": "111111111",
+  "CellType": "\u0000",
+  "PossibleModifications": [
+    4
+  ]
+}

@@ -1,0 +1,18 @@
+{
+  "ItemType": 1,
+  "Id": 9999882,
+  "Name": "$Small_zex_armor",
+  "DisplayCategory": 2,
+  "Availability": 2,
+  "ComponentStatsId": 9999882,
+  "Faction": 183,
+  "Level": 160,
+  "Icon": "244.png",
+  "Layout": "1",
+  "CellType": "3",
+  "PossibleModifications": [
+    3,
+    10,
+    1
+  ]
+}

@@ -1,0 +1,17 @@
+{
+  "ItemType": 1,
+  "Id": 894396,
+  "Name": "$Large_Purge_battery",
+  "DisplayCategory": 3,
+  "Availability": 3,
+  "ComponentStatsId": 894396,
+  "Faction": 555,
+  "Level": 80,
+  "Icon": "336_20251217120157.png",
+  "Layout": "111111111",
+  "CellType": "3",
+  "PossibleModifications": [
+    1,
+    9
+  ]
+}

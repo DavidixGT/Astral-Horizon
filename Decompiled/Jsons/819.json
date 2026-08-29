@@ -1,0 +1,23 @@
+{
+  "ItemType": 1,
+  "Id": 949494,
+  "Name": "$Tail_system_Jörmugandr",
+  "DisplayCategory": 6,
+  "Availability": 2,
+  "ComponentStatsId": 3,
+  "Faction": 12,
+  "Level": 200,
+  "Icon": "jammer",
+  "Color": "#947D43",
+  "Layout": "1",
+  "CellType": "5",
+  "DeviceId": 21,
+  "Restrictions": {
+    "NotForMechanicShips": true,
+    "MaxComponentAmount": 2
+  },
+  "PossibleModifications": [
+    1,
+    4
+  ]
+}

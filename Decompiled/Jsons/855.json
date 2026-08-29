@@ -1,0 +1,14 @@
+{
+  "ItemType": 2,
+  "Id": 23,
+  "DeviceClass": 17,
+  "ScaleEnergyWithShipSize": false,
+  "Size": 2.0,
+  "Cooldown": 70.0,
+  "Lifetime": 2.0,
+  "ActivationType": 2,
+  "Color": "#05C4F9",
+  "Sound": "hit_07",
+  "EffectPrefab": "Wave",
+  "ControlButtonIcon": "controls_shield"
+}

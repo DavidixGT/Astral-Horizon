@@ -1,0 +1,15 @@
+{
+  "ItemType": 11,
+  "Id": 65468,
+  "ArmorPoints": 10.0,
+  "EnergyPoints": 50.0,
+  "EnergyRechargeRate": 10.0,
+  "ShieldRechargeRate": 10.0,
+  "Weight": -100.0,
+  "EnginePower": 0.5,
+  "TurnRate": 0.5,
+  "WeaponFireRateModifier": 0.04,
+  "WeaponDamageModifier": 0.04,
+  "WeaponRangeModifier": 0.04,
+  "WeaponEnergyCostModifier": -0.003
+}

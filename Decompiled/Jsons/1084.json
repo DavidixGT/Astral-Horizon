@@ -1,0 +1,20 @@
+{
+  "ItemType": 101,
+  "AbandonedStarbaseFaction": 9,
+  "StartingShipBuilds": [
+    469645
+  ],
+  "StartingInventory": 12,
+  "SupporterPackShip": 220,
+  "DefaultStarbaseBuild": 192,
+  "MaxEnemyShipsLevel": 450,
+  "EnemyLevel": "MIN(6*distance/5 - 5, MaxEnemyShipsLevel)",
+  "ShipMinSpawnDistance": "IF(size == Destroyer, 0, size == Cruiser, 0, size == Battleship, 0, size == Titan, 50, 0)",
+  "CaptureStarbaseQuest": 9,
+  "SurvivalCombatRules": 3,
+  "StarbaseCombatRules": 4,
+  "FlagshipCombatRules": 5,
+  "ArenaCombatRules": 6,
+  "ChallengeCombatRules": 7,
+  "QuickCombatRules": 2
+}

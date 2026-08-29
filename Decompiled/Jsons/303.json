@@ -1,0 +1,16 @@
+{
+  "ItemType": 1,
+  "Id": 654821,
+  "Name": "Core",
+  "DisplayCategory": 3,
+  "ComponentStatsId": 654821,
+  "Icon": "210_20251112103517.png",
+  "Color": "#587BA6",
+  "Layout": "0",
+  "CellType": "\u0000",
+  "PossibleModifications": [
+    9,
+    1,
+    160
+  ]
+}

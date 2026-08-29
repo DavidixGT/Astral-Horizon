@@ -1,0 +1,19 @@
+{
+  "ItemType": 1,
+  "Id": 68393984,
+  "Name": "$Bio_engine",
+  "DisplayCategory": 4,
+  "Availability": 2,
+  "ComponentStatsId": 68393984,
+  "Faction": 16,
+  "Level": 240,
+  "Icon": "264_20251128112018.png",
+  "Layout": "1111",
+  "CellType": "5",
+  "PossibleModifications": [
+    1,
+    10,
+    11,
+    2
+  ]
+}

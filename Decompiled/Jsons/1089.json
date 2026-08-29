@@ -1,0 +1,27 @@
+{
+  "ItemType": 107,
+  "BeatAllEnemiesFactionList": [
+    555,
+    15,
+    183
+  ],
+  "AttackBonus": "0.08*level",
+  "DefenseBonus": "0.08*level",
+  "ShieldStrengthBonus": "0.08*level",
+  "ShieldRechargeBonus": "0.08*level",
+  "ExperienceBonus": "2.1*level",
+  "FlightSpeed": "BaseFlightSpeed + 0.8*level",
+  "FlightRange": "BaseFlightRange + 0.1*level",
+  "ExplorationLootBonus": "0.8*level",
+  "HeatResistance": "0.08*level",
+  "KineticResistance": "0.08*level",
+  "EnergyResistance": "0.08*level",
+  "MerchantPriceFactor": "1 - 0.077*level",
+  "CraftingPriceFactor": "1 - 0.077*level",
+  "CraftingLevelReduction": "6.8*level",
+  "MaxPlayerShipsLevel": 120,
+  "IncreasedLevelLimit": 300,
+  "BaseFuelCapacity": 10000,
+  "BaseFlightRange": 3.0,
+  "BaseFlightSpeed": 8.0
+}

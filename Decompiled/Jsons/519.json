@@ -1,0 +1,16 @@
+{
+  "ItemType": 1,
+  "Id": 54545567,
+  "Name": "$Fuel_container",
+  "DisplayCategory": 3,
+  "Availability": 1,
+  "ComponentStatsId": 8885,
+  "Icon": "fuel.png",
+  "Layout": "010010010",
+  "CellType": "\u0000",
+  "PossibleModifications": [
+    9,
+    1,
+    4
+  ]
+}

@@ -1,0 +1,37 @@
+{
+  "ItemType": 25,
+  "Id": 856443,
+  "Body": {
+    "Size": 2.0,
+    "Length": 4.0,
+    "Velocity": 60.0,
+    "Range": 100.0,
+    "Weight": 0.03,
+    "Color": "#1C5EA5",
+    "BulletPrefab": 1,
+    "EnergyCost": 1E-05
+  },
+  "Triggers": [
+    {
+      "Condition": 3,
+      "EffectType": 1,
+      "VisualEffect": 1,
+      "Color": "#3D82C1",
+      "Size": 1.5,
+      "Lifetime": 0.1
+    }
+  ],
+  "Effects": [
+    {
+      "Power": 80.0
+    },
+    {
+      "Type": 1,
+      "Power": 1.0
+    },
+    {
+      "Type": 2,
+      "Power": 1.0
+    }
+  ]
+}

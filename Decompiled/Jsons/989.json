@@ -1,0 +1,57 @@
+{
+  "ItemType": 15,
+  "Id": 75454,
+  "StartCondition": 1,
+  "Weight": 0.3,
+  "Nodes": [
+    {
+      "Id": 1,
+      "Type": 10,
+      "Message": "Our radars detected giant asteroid",
+      "Enemy": 12121212,
+      "Actions": [
+        {
+          "TargetNode": 2,
+          "ButtonText": "Attack"
+        },
+        {
+          "TargetNode": 5,
+          "ButtonText": "Ignore"
+        }
+      ]
+    },
+    {
+      "Id": 2,
+      "Type": 20,
+      "DefaultTransition": 3,
+      "FailureTransition": 6,
+      "Enemy": 12121212
+    },
+    {
+      "Id": 3,
+      "Type": 10,
+      "Message": "$MessageCombatReward",
+      "Loot": 75454,
+      "Actions": [
+        {
+          "TargetNode": 4,
+          "ButtonText": "$ACTION_Continue"
+        }
+      ]
+    },
+    {
+      "Id": 4,
+      "Type": 35,
+      "DefaultTransition": 5,
+      "Loot": 75454
+    },
+    {
+      "Id": 5,
+      "Type": 40
+    },
+    {
+      "Id": 6,
+      "Type": 41
+    }
+  ]
+}

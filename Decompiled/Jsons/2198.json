@@ -1,0 +1,23 @@
+{
+  "ItemType": 1,
+  "Id": 87644695,
+  "Name": "$Medium_turbolaser",
+  "DisplayCategory": 1,
+  "Availability": 2,
+  "ComponentStatsId": 1,
+  "Faction": 1212,
+  "Level": 460,
+  "Icon": "Turbo_Laser_Cannon_M.png",
+  "Color": "#497EB5",
+  "Layout": "0110011001100110",
+  "CellType": "4",
+  "WeaponId": 87644695,
+  "AmmunitionId": 87644695,
+  "WeaponSlotType": "C",
+  "PossibleModifications": [
+    5,
+    16,
+    1,
+    7
+  ]
+}

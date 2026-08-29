@@ -1,0 +1,44 @@
+{
+  "ItemType": 16,
+  "Id": 600,
+  "Loot": {
+    "Type": 21,
+    "Items": [
+      {
+        "Loot": {
+          "Type": 2,
+          "MinAmount": 120,
+          "MaxAmount": 600
+        }
+      },
+      {
+        "Loot": {
+          "Type": 5
+        }
+      },
+      {
+        "Loot": {
+          "Type": 10,
+          "MinAmount": 7,
+          "MaxAmount": 21,
+          "ValueRatio": 2.3,
+          "Factions": {
+            "Type": 3
+          }
+        }
+      },
+      {
+        "Loot": {
+          "Type": 31,
+          "ItemId": 110
+        }
+      },
+      {
+        "Loot": {
+          "Type": 31,
+          "ItemId": 82
+        }
+      }
+    ]
+  }
+}

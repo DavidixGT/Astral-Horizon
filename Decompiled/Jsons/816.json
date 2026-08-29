@@ -1,0 +1,14 @@
+{
+  "ItemType": 29,
+  "Id": 698464,
+  "Type": 1,
+  "Image1": "slime_joint.png",
+  "Image2": "slime_tail.png",
+  "ImageScale": 0.1,
+  "ImageOffset": 0.5,
+  "Length": 0.2,
+  "Offset1": 0.5,
+  "Offset2": 0.05,
+  "Angle1": 50.4,
+  "Angle2": 90.0
+}

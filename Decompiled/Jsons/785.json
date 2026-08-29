@@ -1,0 +1,11 @@
+{
+  "ItemType": 10,
+  "Id": 3539382,
+  "ItemId": 3007,
+  "Price": 20,
+  "Hidden": true,
+  "Dependencies": [
+    264
+  ],
+  "CustomCraftingLevel": 160
+}

@@ -1,0 +1,24 @@
+{
+  "ItemType": 1,
+  "Id": 45065,
+  "Name": "\"Gandon\" laser beam",
+  "DisplayCategory": 1,
+  "Availability": 3,
+  "ComponentStatsId": 1,
+  "Faction": 183,
+  "Level": 400,
+  "Icon": "laser2",
+  "Color": "#141414",
+  "Layout": "1111",
+  "CellType": "4",
+  "WeaponId": 45065,
+  "AmmunitionId": 45065,
+  "WeaponSlotType": "L",
+  "PossibleModifications": [
+    5,
+    1,
+    2,
+    7,
+    0
+  ]
+}

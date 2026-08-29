@@ -1,0 +1,12 @@
+{
+  "ItemType": 11,
+  "Id": 68393985,
+  "Type": 1,
+  "ArmorRepairRate": 3.2,
+  "ArmorRepairCooldownModifier": -0.05,
+  "EnergyRechargeRate": -3.2,
+  "Weight": 3.5,
+  "KineticResistance": 4.5,
+  "EnginePower": 4.5,
+  "TurnRate": 6.8
+}

@@ -1,0 +1,17 @@
+{
+  "ItemType": 4,
+  "Id": 869843,
+  "AmmunitionClass": 1,
+  "DamageType": 3,
+  "Size": 3.0,
+  "Damage": 90.0,
+  "Range": 30.0,
+  "Velocity": 7.5,
+  "LifeTime": 30.0,
+  "EnergyCost": 9.0,
+  "CoupledAmmunitionId": 24,
+  "Color": "#B8AF46",
+  "FireSound": "shot_07",
+  "HitSound": "shot_01",
+  "BulletPrefab": "Cloud"
+}

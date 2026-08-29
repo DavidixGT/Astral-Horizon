@@ -1,0 +1,21 @@
+{
+  "ItemType": 1,
+  "Id": 383548534,
+  "Name": "Local Orbit Spatial Shift Integrator (LOSSI)",
+  "DisplayCategory": 6,
+  "Availability": 2,
+  "ComponentStatsId": 3,
+  "Faction": 15,
+  "Level": 80,
+  "Icon": "teleporter",
+  "Color": "#0086FF",
+  "Layout": "1111",
+  "CellType": "2",
+  "DeviceId": 383548534,
+  "PossibleModifications": [
+    7,
+    1,
+    2,
+    6
+  ]
+}

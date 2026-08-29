@@ -1,0 +1,17 @@
+{
+  "ItemType": 1,
+  "Id": 12444454,
+  "Name": "$Drone_Chip",
+  "DisplayCategory": 5,
+  "Availability": 1,
+  "ComponentStatsId": 12444454,
+  "Icon": "chip.png",
+  "Layout": "1",
+  "CellType": "2",
+  "PossibleModifications": [
+    17,
+    18,
+    20,
+    19
+  ]
+}

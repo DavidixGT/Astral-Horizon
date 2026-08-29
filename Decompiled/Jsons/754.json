@@ -1,0 +1,8 @@
+{
+  "ItemType": 11,
+  "Id": 67898,
+  "EnergyRechargeRate": 5.0,
+  "EnergyRechargeCooldownModifier": -0.1,
+  "ShieldRechargeRate": 5.0,
+  "ShieldRechargeCooldownModifier": -0.1
+}

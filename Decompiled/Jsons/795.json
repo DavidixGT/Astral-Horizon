@@ -1,0 +1,21 @@
+{
+  "ItemType": 1,
+  "Id": 897654,
+  "Name": "Raven",
+  "DisplayCategory": 5,
+  "Availability": 2,
+  "ComponentStatsId": 2,
+  "Faction": 3,
+  "Icon": "hangar1.png",
+  "Color": "#8C8CFF",
+  "Layout": "0000000000000000000000000000000000000000000000000",
+  "CellType": "\u0000",
+  "DroneBayId": 1,
+  "DroneId": 51,
+  "PossibleModifications": [
+    17,
+    18,
+    20,
+    19
+  ]
+}

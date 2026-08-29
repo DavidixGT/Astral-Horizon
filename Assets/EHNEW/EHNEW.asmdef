@@ -1,0 +1,16 @@
+{
+    "name": "EHNEW",
+    "rootNamespace": "EHNEW",
+    "references": [
+        "CommonComponents"
+    ],
+    "includePlatforms": [],
+    "excludePlatforms": [],
+    "allowUnsafeCode": false,
+    "overrideReferences": false,
+    "precompiledReferences": [],
+    "autoReferenced": true,
+    "defineConstraints": [],
+    "versionDefines": [],
+    "noEngineReferences": false
+}

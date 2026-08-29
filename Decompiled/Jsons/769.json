@@ -1,0 +1,16 @@
+{
+  "ItemType": 2,
+  "Id": 383548534,
+  "DeviceClass": 10,
+  "EnergyConsumption": 15.0,
+  "Power": 1.0,
+  "Range": 800.0,
+  "Size": 2.0,
+  "Cooldown": 4.0,
+  "ActivationType": 1,
+  "Color": "#FE38E4",
+  "Sound": "hit_01",
+  "EffectPrefab": "FlashAdditive",
+  "VisualEffect": 13,
+  "ControlButtonIcon": "controls_gear"
+}

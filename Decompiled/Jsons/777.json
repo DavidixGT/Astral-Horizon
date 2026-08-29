@@ -1,0 +1,18 @@
+{
+  "ItemType": 1,
+  "Id": 87484,
+  "Name": "$Optimization_chip",
+  "DisplayCategory": 6,
+  "Availability": 2,
+  "ComponentStatsId": 87484,
+  "Faction": 555,
+  "Level": 80,
+  "Icon": "chip.png",
+  "Color": "#DF0505",
+  "Layout": "1",
+  "CellType": "2",
+  "PossibleModifications": [
+    1,
+    2
+  ]
+}

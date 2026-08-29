@@ -1,0 +1,23 @@
+{
+  "ItemType": 1,
+  "Id": 49494,
+  "Name": "$Plasma_field",
+  "DisplayCategory": 1,
+  "Availability": 2,
+  "ComponentStatsId": 1,
+  "Faction": 1212,
+  "Level": 350,
+  "Icon": "doom1",
+  "Color": "#A5A5A5",
+  "Layout": "1111",
+  "CellType": "4",
+  "WeaponId": 49494,
+  "AmmunitionId": 49494,
+  "WeaponSlotType": "S",
+  "PossibleModifications": [
+    14,
+    5,
+    1,
+    2
+  ]
+}

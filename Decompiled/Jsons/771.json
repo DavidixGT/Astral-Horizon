@@ -1,0 +1,14 @@
+{
+  "ItemType": 1,
+  "Id": 456734,
+  "Name": "$Nanofiberstructure",
+  "DisplayCategory": 6,
+  "ComponentStatsId": 456734,
+  "Level": 5,
+  "Icon": "6_20230710205911.png",
+  "Color": "#C0FFC0",
+  "Layout": "1111",
+  "PossibleModifications": [
+    4
+  ]
+}

@@ -1,0 +1,26 @@
+{
+  "ItemType": 1,
+  "Id": 58922726,
+  "Name": "$Probe_launcher",
+  "DisplayCategory": 1,
+  "Availability": 2,
+  "ComponentStatsId": 1,
+  "Faction": 1214,
+  "Level": 200,
+  "Icon": "321_20251209103422.png",
+  "Layout": "0110011001100110",
+  "CellType": "4",
+  "WeaponId": 58922726,
+  "AmmunitionId": 58922726,
+  "WeaponSlotType": "M",
+  "PossibleModifications": [
+    13,
+    8,
+    21,
+    6,
+    16,
+    5,
+    2,
+    1
+  ]
+}

@@ -1,0 +1,24 @@
+{
+  "ItemType": 1,
+  "Id": 678934,
+  "Name": "$Firework_missile",
+  "DisplayCategory": 1,
+  "Availability": 2,
+  "ComponentStatsId": 1,
+  "Level": 50,
+  "Icon": "missile3",
+  "Color": "#FDB5FF",
+  "Layout": "111111000",
+  "CellType": "4",
+  "WeaponId": 678934,
+  "AmmunitionId": 9166565,
+  "PossibleModifications": [
+    5,
+    16,
+    6,
+    1,
+    8,
+    13,
+    2
+  ]
+}

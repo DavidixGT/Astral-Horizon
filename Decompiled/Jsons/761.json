@@ -1,0 +1,16 @@
+{
+  "ItemType": 1,
+  "Id": 3016,
+  "Name": "$Inertial_Corrector",
+  "DisplayCategory": 6,
+  "Availability": 1,
+  "ComponentStatsId": 3016,
+  "Faction": 6,
+  "Level": 180,
+  "Icon": "inertia4.png",
+  "Layout": "1111111111111111",
+  "CellType": "2",
+  "PossibleModifications": [
+    2
+  ]
+}

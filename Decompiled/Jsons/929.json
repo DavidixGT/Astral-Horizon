@@ -1,0 +1,7 @@
+{
+  "ItemType": 30,
+  "Id": 4,
+  "InitialEnemyShips": "7",
+  "MaxEnemyShips": "150",
+  "DisablePlanet": true
+}

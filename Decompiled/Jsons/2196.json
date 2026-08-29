@@ -1,0 +1,12 @@
+{
+  "ItemType": 3,
+  "Id": 954954,
+  "FireRate": 8.5,
+  "Spread": 1.0,
+  "ActivationType": 1,
+  "ShotSound": "shot_04",
+  "ShotEffectPrefab": "FlashAdditive",
+  "VisualEffect": 23,
+  "EffectSize": 2.0,
+  "ControlButtonIcon": "controls_shot"
+}

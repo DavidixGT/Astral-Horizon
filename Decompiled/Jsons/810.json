@@ -1,0 +1,23 @@
+{
+  "ItemType": 1,
+  "Id": 393933,
+  "Name": "$Tail_system_Covid6019",
+  "DisplayCategory": 6,
+  "Availability": 2,
+  "ComponentStatsId": 393933,
+  "Faction": 16,
+  "Level": 400,
+  "Icon": "jammer",
+  "Color": "#00FF00",
+  "Layout": "1",
+  "CellType": "5",
+  "DeviceId": 49494,
+  "Restrictions": {
+    "NotForMechanicShips": true,
+    "MaxComponentAmount": 2
+  },
+  "PossibleModifications": [
+    1,
+    4
+  ]
+}

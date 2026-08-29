@@ -1,0 +1,15 @@
+{
+  "ItemType": 16,
+  "Id": 344567,
+  "Loot": {
+    "Type": 41,
+    "MinAmount": 1,
+    "MaxAmount": 1,
+    "Factions": {
+      "Type": 1,
+      "List": [
+        0
+      ]
+    }
+  }
+}

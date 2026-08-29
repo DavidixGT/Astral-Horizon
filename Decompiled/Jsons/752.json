@@ -1,0 +1,23 @@
+{
+  "ItemType": 6,
+  "Id": 69040,
+  "ShipType": 1,
+  "SizeClass": -1,
+  "Name": "Drone bay j-32",
+  "Faction": 16,
+  "IconImage": "j-23.png",
+  "IconScale": 1.0,
+  "ModelImage": "j-23.png",
+  "ModelScale": 1.0,
+  "Layout": "0004004000000444400000034430000033443300000333330000033330000000330000000533000000055550000000050000",
+  "Barrels": [
+    {
+      "Position": {
+        "x": 0.6888889
+      },
+      "AutoAimingArc": 180.0,
+      "RotationSpeed": 180.0
+    }
+  ],
+  "BuiltinDevices": []
+}

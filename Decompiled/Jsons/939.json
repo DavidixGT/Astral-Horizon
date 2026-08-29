@@ -1,0 +1,17 @@
+{
+  "ItemType": 18,
+  "Id": 673873,
+  "Factions": {
+    "Type": 1,
+    "List": [
+      7,
+      15
+    ]
+  },
+  "LevelBonus": 20,
+  "SpecificShips": [
+    3020,
+    3020
+  ],
+  "CombatRules": 5
+}

@@ -1,0 +1,54 @@
+{
+  "ItemType": 26,
+  "Id": 1024,
+  "Elements": [
+    {
+      "Type": 1,
+      "Image": "star",
+      "ColorMode": 2,
+      "Color": "#00FFFFFF",
+      "GrowthRate": 1.0,
+      "Lifetime": 0.6
+    },
+    {
+      "Type": 1,
+      "Image": "star",
+      "ColorMode": 2,
+      "Color": "#00FFFFFF",
+      "Size": 0.75,
+      "GrowthRate": 1.5,
+      "Lifetime": 0.5
+    },
+    {
+      "Type": 1,
+      "Image": "star",
+      "ColorMode": 2,
+      "Color": "#00FFFFFF",
+      "GrowthRate": -0.5
+    },
+    {
+      "Type": 2,
+      "Image": "wave",
+      "ColorMode": 3,
+      "Size": 4.0,
+      "GrowthRate": -1.0
+    },
+    {
+      "Type": 2,
+      "Image": "wave",
+      "ColorMode": 3
+    },
+    {
+      "Type": 2,
+      "Image": "wave",
+      "ColorMode": 3,
+      "Size": 1.05
+    },
+    {
+      "Type": 2,
+      "Image": "wave",
+      "ColorMode": 3,
+      "Size": 1.1
+    }
+  ]
+}

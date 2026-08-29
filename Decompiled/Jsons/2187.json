@@ -1,0 +1,27 @@
+{
+  "ItemType": 1,
+  "Id": 1021,
+  "Name": "$Helix",
+  "DisplayCategory": 1,
+  "Availability": 2,
+  "ComponentStatsId": 1,
+  "Faction": 1214,
+  "Level": 250,
+  "Icon": "gun2",
+  "Color": "#657FFF",
+  "Layout": "110110110",
+  "CellType": "4",
+  "WeaponId": 1021,
+  "AmmunitionId": 1021,
+  "WeaponSlotType": "X",
+  "PossibleModifications": [
+    13,
+    8,
+    1,
+    2,
+    7,
+    6,
+    16,
+    5
+  ]
+}

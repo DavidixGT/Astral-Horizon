@@ -1,0 +1,16 @@
+{
+  "ItemType": 1,
+  "Id": 197,
+  "Name": "$Miniarmor",
+  "DisplayCategory": 2,
+  "Availability": 1,
+  "ComponentStatsId": 197,
+  "Icon": "armor11",
+  "Color": "#796599",
+  "Layout": "1",
+  "PossibleModifications": [
+    1,
+    3,
+    4
+  ]
+}

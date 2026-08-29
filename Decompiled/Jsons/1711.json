@@ -1,0 +1,43 @@
+{
+  "ItemType": 6,
+  "Id": 34567824,
+  "Name": "Rott",
+  "Faction": 50,
+  "IconImage": "DL_f.png",
+  "IconScale": 1.0,
+  "ModelImage": "DL_f.png",
+  "ModelScale": 1.0,
+  "EngineColor": "#2D120A",
+  "Engines": [
+    {
+      "Position": {
+        "x": -0.8
+      },
+      "Size": 0.4
+    }
+  ],
+  "Layout": "0440000440044000444001443244400144322440012233210001122321000012332100000111100000055550000005555000",
+  "Barrels": [
+    {
+      "Position": {
+        "x": 0.6666667,
+        "y": 0.5555556
+      },
+      "Rotation": -11.1,
+      "WeaponClass": "L"
+    },
+    {
+      "Position": {
+        "x": 0.6666667,
+        "y": -0.6
+      },
+      "Rotation": 5.9,
+      "WeaponClass": "L"
+    }
+  ],
+  "Features": {
+    "ArmorBonus": 0.4,
+    "Regeneration": true
+  },
+  "BuiltinDevices": []
+}

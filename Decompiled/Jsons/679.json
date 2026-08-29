@@ -1,0 +1,53 @@
+{
+  "ItemType": 12,
+  "Id": 160,
+  "Description": "Lock in",
+  "Modifications": [
+    {
+      "Type": 62,
+      "Gray3": 0.4,
+      "Gray2": 0.6,
+      "Gray1": 0.85,
+      "Purple": 2E+26,
+      "Gold": 3E+28
+    },
+    {
+      "Type": 24,
+      "Gray3": 0.7,
+      "Gray2": 0.8,
+      "Gray1": 0.9,
+      "Green": 1.1,
+      "Purple": 1.25,
+      "Gold": 3E+28
+    },
+    {
+      "Type": 24,
+      "Gray3": 1.42857,
+      "Gray2": 1.25,
+      "Gray1": 1.11111,
+      "Green": 0.90909,
+      "Purple": 0.8,
+      "Gold": 3E+28
+    },
+    {
+      "Type": 25,
+      "Gold": 3E+28
+    },
+    {
+      "Type": 22,
+      "Gold": 3E+28
+    },
+    {
+      "Type": 20,
+      "Gold": 3E+28
+    },
+    {
+      "Type": 23,
+      "Gold": 3E+28
+    },
+    {
+      "Type": 30,
+      "Gold": 3E+28
+    }
+  ]
+}

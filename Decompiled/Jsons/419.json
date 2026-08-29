@@ -1,0 +1,24 @@
+{
+  "ItemType": 1,
+  "Id": 28599,
+  "Name": "Spectrum",
+  "DisplayCategory": 5,
+  "Availability": 1,
+  "ComponentStatsId": 2,
+  "Faction": 2,
+  "Level": 50,
+  "Icon": "hangar1.png",
+  "Color": "#FF8080",
+  "Layout": "0000000000000000000000000",
+  "CellType": "1",
+  "DroneBayId": 6,
+  "DroneId": 45,
+  "PossibleModifications": [
+    17,
+    18,
+    19,
+    20,
+    1,
+    2
+  ]
+}

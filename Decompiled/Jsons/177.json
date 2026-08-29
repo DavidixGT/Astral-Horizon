@@ -1,0 +1,14 @@
+{
+  "ItemType": 26,
+  "Id": 683893,
+  "Elements": [
+    {
+      "Type": 1,
+      "Image": "352_20251224142718.png",
+      "Size": 1.001,
+      "GrowthRate": 0.5,
+      "Lifetime": 0.2,
+      "ParticleSize": 2.001
+    }
+  ]
+}

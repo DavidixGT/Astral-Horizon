@@ -1,0 +1,25 @@
+{
+  "ItemType": 1,
+  "Id": 1635,
+  "Name": "$Proxi_beam",
+  "DisplayCategory": 1,
+  "Availability": 2,
+  "ComponentStatsId": 1,
+  "Faction": 555,
+  "Level": 200,
+  "Icon": "firework",
+  "Color": "#8AF4F4",
+  "Layout": "0111001110011100111001110",
+  "CellType": "4",
+  "WeaponId": 922,
+  "AmmunitionId": 65446,
+  "WeaponSlotType": "L",
+  "PossibleModifications": [
+    6,
+    16,
+    5,
+    2,
+    7,
+    1
+  ]
+}

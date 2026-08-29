@@ -1,0 +1,73 @@
+{
+  "ItemType": 15,
+  "Id": 1,
+  "Name": "$Quest_Tutorial",
+  "QuestType": 2,
+  "StartCondition": 4,
+  "Nodes": [
+    {
+      "Id": 1,
+      "Type": 10,
+      "Message": "Hello, Captain, we're sorry, but during the battle with the ???, our entire fleet was destroyed, and miraculously, you were the only one left alive. We were in a coma for 20 years, and perhaps you've forgotten everything. I want to remind you that you've been chosen to pilot our expedition into this galaxy. Following \"PRJ\"- I can't say this. Go ahead. You're on your own.",
+      "Character": 847474,
+      "Actions": [
+        {
+          "TargetNode": 2,
+          "ButtonText": "$ACTION_Continue"
+        }
+      ]
+    },
+    {
+      "Id": 2,
+      "Type": 10,
+      "Message": "Your ship, Brawocooll, is equipped with a hyperdrive, which allows you to traverse the stars.",
+      "Character": 847474,
+      "Actions": [
+        {
+          "TargetNode": 3,
+          "ButtonText": "$ACTION_Continue"
+        }
+      ]
+    },
+    {
+      "Id": 3,
+      "Type": 10,
+      "Message": "It can also carry several combat ships, in case you encounter hostiles. Would you like to try it in action?",
+      "Character": 847474,
+      "Actions": [
+        {
+          "TargetNode": 4,
+          "ButtonText": "$TUTORIAL_ACTION_Training"
+        },
+        {
+          "TargetNode": 5,
+          "ButtonText": "$TUTORIAL_ACTION_Skip"
+        }
+      ]
+    },
+    {
+      "Id": 4,
+      "Type": 20,
+      "DefaultTransition": 5,
+      "FailureTransition": 3,
+      "Enemy": 1,
+      "Loot": 8
+    },
+    {
+      "Id": 5,
+      "Type": 10,
+      "Message": "$TUTORIAL_End",
+      "Character": 847474,
+      "Actions": [
+        {
+          "TargetNode": 6,
+          "ButtonText": "$ACTION_Continue"
+        }
+      ]
+    },
+    {
+      "Id": 6,
+      "Type": 40
+    }
+  ]
+}

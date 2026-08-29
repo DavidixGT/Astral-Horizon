@@ -1,0 +1,17 @@
+{
+  "ItemType": 4,
+  "Id": 1016,
+  "AmmunitionClass": 18,
+  "DamageType": 2,
+  "Impulse": 10.0,
+  "Size": 3.0,
+  "AreaOfEffect": 2.0,
+  "Damage": 480.0,
+  "Range": 30.0,
+  "LifeTime": 0.2,
+  "EnergyCost": 60.0,
+  "Color": "#0066FF",
+  "FireSound": "*TractorLoop",
+  "HitEffectPrefab": "FlashAdditive",
+  "BulletPrefab": "Laser"
+}

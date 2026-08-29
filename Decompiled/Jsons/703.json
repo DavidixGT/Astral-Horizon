@@ -1,0 +1,19 @@
+{
+  "ItemType": 1,
+  "Id": 975958,
+  "Name": "$Large_Combustion_drive",
+  "DisplayCategory": 4,
+  "Availability": 2,
+  "ComponentStatsId": 975958,
+  "Faction": 555,
+  "Level": 125,
+  "Icon": "engine4",
+  "Color": "#00BBFF",
+  "Layout": "111111111",
+  "CellType": "5",
+  "PossibleModifications": [
+    1,
+    11,
+    12
+  ]
+}

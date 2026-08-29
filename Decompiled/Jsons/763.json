@@ -1,0 +1,18 @@
+{
+  "ItemType": 1,
+  "Id": 84561,
+  "Name": "$RangemasterUnit_M",
+  "DisplayCategory": 6,
+  "Availability": 1,
+  "ComponentStatsId": 48562,
+  "Faction": 8,
+  "Level": 90,
+  "Icon": "347_20251221185820.png",
+  "Color": "#FFFFA0",
+  "Layout": "010011011",
+  "CellType": "2",
+  "PossibleModifications": [
+    1,
+    2
+  ]
+}

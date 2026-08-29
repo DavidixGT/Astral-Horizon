@@ -1,0 +1,19 @@
+{
+  "ItemType": 1,
+  "Id": 259,
+  "Name": "$Ability_to_survive_after_dying",
+  "DisplayCategory": 6,
+  "Availability": 2,
+  "ComponentStatsId": 3,
+  "Faction": 16,
+  "Level": 175,
+  "Icon": "core",
+  "Layout": "0",
+  "CellType": "2",
+  "DeviceId": 23,
+  "PossibleModifications": [
+    1,
+    2,
+    6
+  ]
+}

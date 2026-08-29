@@ -1,0 +1,22 @@
+{
+  "ItemType": 1,
+  "Id": 9325892,
+  "Name": "$Heavy_plasma_beam",
+  "DisplayCategory": 1,
+  "Availability": 2,
+  "ComponentStatsId": 1,
+  "Level": 230,
+  "Icon": "plasmaComplex.png",
+  "Layout": "0110011001100110",
+  "CellType": "4",
+  "WeaponId": 9325892,
+  "AmmunitionId": 9325892,
+  "WeaponSlotType": "L",
+  "PossibleModifications": [
+    1,
+    2,
+    7,
+    5,
+    16
+  ]
+}

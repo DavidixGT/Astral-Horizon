@@ -1,0 +1,13 @@
+{
+  "ItemType": 3,
+  "Id": 678934,
+  "WeaponClass": 4,
+  "FireRate": 1.0,
+  "Spread": 1.0,
+  "Magazine": 3,
+  "ActivationType": 1,
+  "ShotEffectPrefab": "FlashAdditive",
+  "VisualEffect": 1,
+  "EffectSize": 0.8,
+  "ControlButtonIcon": "controls_shot"
+}

@@ -1,0 +1,16 @@
+{
+  "ItemType": 1,
+  "Id": 564646,
+  "Name": "$Small_prozin_armor",
+  "DisplayCategory": 2,
+  "Availability": 1,
+  "ComponentStatsId": 985454,
+  "Faction": 555,
+  "Icon": "214_20251113165619.png",
+  "Layout": "1",
+  "CellType": "1",
+  "PossibleModifications": [
+    1,
+    3
+  ]
+}

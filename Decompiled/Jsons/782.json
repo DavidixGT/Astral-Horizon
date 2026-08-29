@@ -1,0 +1,16 @@
+{
+  "ItemType": 1,
+  "Id": 3009,
+  "Name": "$Particle_Reactor",
+  "DisplayCategory": 3,
+  "Availability": 2,
+  "ComponentStatsId": 3010,
+  "Level": 300,
+  "Icon": "particleReactorM.png",
+  "Layout": "1111",
+  "CellType": "2",
+  "PossibleModifications": [
+    12,
+    1
+  ]
+}

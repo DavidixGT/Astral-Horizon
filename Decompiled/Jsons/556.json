@@ -1,0 +1,16 @@
+{
+  "ItemType": 1,
+  "Id": 7284444,
+  "Name": "$anom",
+  "Description": "    ",
+  "DisplayCategory": 6,
+  "Availability": 1,
+  "ComponentStatsId": 72889,
+  "Icon": "lightweight1",
+  "Color": "#FF0300",
+  "Layout": "0",
+  "CellType": "\u0000",
+  "PossibleModifications": [
+    4
+  ]
+}

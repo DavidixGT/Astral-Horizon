@@ -1,0 +1,26 @@
+{
+  "ItemType": 1,
+  "Id": 954954,
+  "Name": "$Cation_cannon",
+  "DisplayCategory": 1,
+  "Availability": 1,
+  "ComponentStatsId": 1,
+  "Faction": 555,
+  "Level": 50,
+  "Icon": "Ion_M3.png",
+  "Layout": "0110011001100110",
+  "CellType": "4",
+  "WeaponId": 954954,
+  "AmmunitionId": 95959,
+  "WeaponSlotType": "C",
+  "PossibleModifications": [
+    7,
+    16,
+    5,
+    1,
+    2,
+    6,
+    13,
+    8
+  ]
+}

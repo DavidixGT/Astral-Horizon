@@ -1,0 +1,17 @@
+{
+  "ItemType": 16,
+  "Id": 75454,
+  "Loot": {
+    "Type": 21,
+    "Items": [
+      {
+        "Loot": {
+          "Type": 25,
+          "ItemId": 169595,
+          "MinAmount": 1,
+          "MaxAmount": 5
+        }
+      }
+    ]
+  }
+}

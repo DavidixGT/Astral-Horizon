@@ -1,0 +1,20 @@
+{
+  "ItemType": 1,
+  "Id": 9946,
+  "Name": "Slime",
+  "DisplayCategory": 5,
+  "ComponentStatsId": 2,
+  "Faction": 16,
+  "Icon": "hangar1.png",
+  "Color": "#00FF00",
+  "Layout": "000000000000000000000000000000000000",
+  "CellType": "\u0000",
+  "DroneBayId": 1,
+  "DroneId": 276,
+  "PossibleModifications": [
+    17,
+    18,
+    20,
+    19
+  ]
+}

@@ -1,0 +1,11 @@
+{
+  "ItemType": 10,
+  "Id": 282,
+  "DoesnPreventUnlocking": true,
+  "ItemId": 96,
+  "Price": 20,
+  "Dependencies": [
+    242,
+    233
+  ]
+}

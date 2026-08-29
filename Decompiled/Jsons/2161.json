@@ -1,0 +1,26 @@
+{
+  "ItemType": 1,
+  "Id": 249320,
+  "Name": "$Bion_cannon",
+  "DisplayCategory": 1,
+  "Availability": 3,
+  "ComponentStatsId": 1,
+  "Faction": 16,
+  "Level": 360,
+  "Icon": "bion.png",
+  "Layout": "110110110",
+  "CellType": "4",
+  "WeaponId": 249320,
+  "AmmunitionId": 249320,
+  "WeaponSlotType": "C",
+  "PossibleModifications": [
+    1,
+    6,
+    16,
+    5,
+    13,
+    8,
+    7,
+    2
+  ]
+}

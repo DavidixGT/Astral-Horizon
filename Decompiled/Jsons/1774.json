@@ -1,0 +1,13 @@
+{
+  "ItemType": 10,
+  "Id": 4658125,
+  "Type": 1,
+  "ItemId": 465895,
+  "Price": 85,
+  "Dependencies": [
+    465845,
+    2605959,
+    6686
+  ],
+  "CustomCraftingLevel": 250
+}

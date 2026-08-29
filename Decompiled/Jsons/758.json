@@ -1,0 +1,19 @@
+{
+  "ItemType": 1,
+  "Id": 4013,
+  "Name": "$Hybrid_Recharging_Component",
+  "DisplayCategory": 3,
+  "Availability": 1,
+  "ComponentStatsId": 4013,
+  "Faction": 1,
+  "Level": 80,
+  "Icon": "hybrid.png",
+  "Color": "#C0DCFF",
+  "Layout": "011011011",
+  "CellType": "0",
+  "PossibleModifications": [
+    9,
+    3,
+    1
+  ]
+}

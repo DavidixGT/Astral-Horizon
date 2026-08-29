@@ -1,0 +1,19 @@
+{
+  "ItemType": 1,
+  "Id": 255,
+  "Name": "$Ability_to_clone_your_ship",
+  "DisplayCategory": 6,
+  "Availability": 2,
+  "ComponentStatsId": 3,
+  "Faction": 16,
+  "Level": 20,
+  "Icon": "zygote1",
+  "Layout": "000000000",
+  "CellType": "2",
+  "DeviceId": 22,
+  "PossibleModifications": [
+    1,
+    2,
+    6
+  ]
+}

@@ -1,0 +1,15 @@
+{
+  "ItemType": 1,
+  "Id": 67898,
+  "Name": "$ZeroPoint_reactor",
+  "DisplayCategory": 3,
+  "Availability": 1,
+  "ComponentStatsId": 67898,
+  "Icon": "reactor21",
+  "Layout": "000000000",
+  "CellType": "2",
+  "PossibleModifications": [
+    12,
+    4
+  ]
+}

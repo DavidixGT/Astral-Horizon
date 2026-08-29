@@ -1,0 +1,54 @@
+{
+  "ItemType": 6,
+  "Id": 1023,
+  "SizeClass": 1,
+  "Name": "Tigr",
+  "Faction": 16,
+  "IconImage": "tigr.png",
+  "IconScale": 1.0,
+  "ModelImage": "tigr.png",
+  "ModelScale": 1.0,
+  "EngineColor": "#40B5FF00",
+  "Engines": [
+    {
+      "Position": {
+        "x": -0.44
+      },
+      "Size": 0.1
+    },
+    {
+      "Position": {
+        "x": -0.3,
+        "y": -0.6
+      },
+      "Size": 0.1
+    },
+    {
+      "Position": {
+        "x": -0.3,
+        "y": 0.6
+      },
+      "Size": 0.1
+    }
+  ],
+  "Layout": "0000000000000444400000443344000443223440033222233003322223305533553355355355355300000000000000000000",
+  "Barrels": [
+    {
+      "Position": {
+        "x": 0.9
+      }
+    }
+  ],
+  "Features": {
+    "KineticResistance": 1.5,
+    "ShipWeightBonus": -0.2,
+    "EquipmentWeightBonus": -0.2,
+    "Regeneration": true
+  },
+  "KineticResistance": 5.0,
+  "Regeneration": true,
+  "BuiltinDevices": [
+    18
+  ],
+  "BaseWeightModifier": -0.75
+}

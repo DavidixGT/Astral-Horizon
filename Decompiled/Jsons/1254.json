@@ -1,0 +1,16 @@
+{
+  "ItemType": 6,
+  "Id": 93595043,
+  "ShipType": 3,
+  "ShipRarity": 2,
+  "SizeClass": -1,
+  "Name": "хуйня",
+  "IconImage": "f1s1",
+  "IconScale": 0.1,
+  "ModelImage": "f1s1",
+  "ModelScale": 0.1,
+  "Layout": "333340000",
+  "Barrels": [
+    {}
+  ]
+}

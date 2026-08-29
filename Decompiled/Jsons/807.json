@@ -1,0 +1,10 @@
+{
+  "ItemType": 11,
+  "Id": 6789,
+  "Type": 1,
+  "ArmorPoints": 140.0,
+  "ArmorRepairRate": 40.0,
+  "EnergyPoints": 120.0,
+  "EnergyRechargeRate": 34.0,
+  "Weight": 300.0
+}

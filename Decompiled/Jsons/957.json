@@ -1,0 +1,40 @@
+{
+  "ItemType": 16,
+  "Id": 595,
+  "Loot": {
+    "Type": 21,
+    "Items": [
+      {
+        "Loot": {
+          "Type": 4,
+          "MinAmount": 600,
+          "MaxAmount": 9000
+        }
+      },
+      {
+        "Loot": {
+          "Type": 10,
+          "MinAmount": 90,
+          "MaxAmount": 90,
+          "ValueRatio": 600.0,
+          "Factions": {
+            "Type": 3
+          }
+        }
+      },
+      {
+        "Loot": {
+          "Type": 41,
+          "MinAmount": 149,
+          "MaxAmount": 499,
+          "Factions": {
+            "Type": 1,
+            "List": [
+              555
+            ]
+          }
+        }
+      }
+    ]
+  }
+}

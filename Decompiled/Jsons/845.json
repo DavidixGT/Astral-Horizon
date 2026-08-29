@@ -1,0 +1,12 @@
+{
+  "ItemType": 2,
+  "Id": 25,
+  "DeviceClass": 16,
+  "ScaleEnergyWithShipSize": false,
+  "Size": 2.0,
+  "Cooldown": 5.0,
+  "Color": "#FFC6F4",
+  "Sound": "launch_08",
+  "EffectPrefab": "OrbAdditive",
+  "ControlButtonIcon": "controls_drone"
+}

@@ -1,0 +1,95 @@
+{
+  "ItemType": 15,
+  "Id": 402522,
+  "Name": "???",
+  "QuestType": 2,
+  "StartCondition": 1,
+  "Weight": 0.03,
+  "Requirement": {
+    "Type": 6,
+    "MinValue": 200,
+    "MaxValue": 9999
+  },
+  "Nodes": [
+    {
+      "Id": 1,
+      "Type": 10,
+      "Message": "???",
+      "Character": 3,
+      "Actions": [
+        {
+          "TargetNode": 2,
+          "ButtonText": "$Action_Accept"
+        },
+        {
+          "TargetNode": 6,
+          "ButtonText": "$Action_Decline"
+        }
+      ]
+    },
+    {
+      "Id": 2,
+      "Type": 17,
+      "Transitions": [
+        {
+          "TargetNode": 3,
+          "Requirement": {
+            "Type": 7,
+            "MinValue": 20,
+            "MaxValue": 40
+          }
+        }
+      ]
+    },
+    {
+      "Id": 3,
+      "Type": 10,
+      "Message": "Bushrak \"death\" fleet detected!",
+      "Enemy": 93393,
+      "Character": 3,
+      "Actions": [
+        {
+          "TargetNode": 8,
+          "ButtonText": "Fight"
+        }
+      ]
+    },
+    {
+      "Id": 8,
+      "Type": 20,
+      "DefaultTransition": 4,
+      "FailureTransition": 7,
+      "Enemy": 93393
+    },
+    {
+      "Id": 4,
+      "Type": 10,
+      "Message": "...",
+      "Loot": 689444,
+      "Actions": [
+        {
+          "TargetNode": 5,
+          "ButtonText": "$ACTION_Continue"
+        }
+      ]
+    },
+    {
+      "Id": 5,
+      "Type": 35,
+      "DefaultTransition": 9,
+      "Loot": 689444
+    },
+    {
+      "Id": 6,
+      "Type": 42
+    },
+    {
+      "Id": 7,
+      "Type": 41
+    },
+    {
+      "Id": 9,
+      "Type": 40
+    }
+  ]
+}

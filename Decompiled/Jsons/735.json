@@ -1,0 +1,21 @@
+{
+  "ItemType": 1,
+  "Id": 585496,
+  "Name": "$Stabilization_field",
+  "DisplayCategory": 2,
+  "ComponentStatsId": 585496,
+  "Faction": 555,
+  "Level": 900,
+  "Icon": "doom1",
+  "Color": "#00BBFF",
+  "Layout": "1",
+  "CellType": "2",
+  "Restrictions": {
+    "MaxComponentAmount": 2
+  },
+  "PossibleModifications": [
+    1,
+    2,
+    0
+  ]
+}

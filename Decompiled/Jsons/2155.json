@@ -1,0 +1,12 @@
+{
+  "ItemType": 3,
+  "Id": 93945933,
+  "FireRate": 0.9,
+  "Spread": 1.1,
+  "ActivationType": 1,
+  "ShotSound": "Blaster2",
+  "ShotEffectPrefab": "FlashAdditive",
+  "VisualEffect": 1,
+  "EffectSize": 1.5,
+  "ControlButtonIcon": "controls_shot"
+}

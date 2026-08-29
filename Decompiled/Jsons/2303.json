@@ -1,0 +1,25 @@
+{
+  "ItemType": 1,
+  "Id": 393893,
+  "Name": "$Vanguard",
+  "DisplayCategory": 1,
+  "Availability": 2,
+  "ComponentStatsId": 1,
+  "Level": 20,
+  "Icon": "318_20251208192524.png",
+  "Layout": "1111111111111111",
+  "CellType": "4",
+  "WeaponId": 393893,
+  "AmmunitionId": 393893,
+  "WeaponSlotType": "M",
+  "PossibleModifications": [
+    1,
+    2,
+    13,
+    8,
+    21,
+    16,
+    5,
+    6
+  ]
+}

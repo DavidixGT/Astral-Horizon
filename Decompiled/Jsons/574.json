@@ -1,0 +1,12 @@
+{
+  "ItemType": 11,
+  "Id": 12444454,
+  "Type": 1,
+  "EnergyRechargeRate": -1.9,
+  "Weight": 20.0,
+  "DroneRangeModifier": 0.35,
+  "DroneDamageModifier": 0.35,
+  "DroneDefenseModifier": 0.35,
+  "DroneSpeedModifier": 0.35,
+  "DronesBuiltPerSecond": 4.0
+}

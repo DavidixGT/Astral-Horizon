@@ -1,0 +1,17 @@
+{
+  "ItemType": 1,
+  "Id": 23456,
+  "Name": "$Small_Thorium_capacitor",
+  "DisplayCategory": 3,
+  "Availability": 2,
+  "ComponentStatsId": 23456,
+  "Faction": 123,
+  "Level": 150,
+  "Icon": "ion_fuelcell_s.png",
+  "Color": "#48B671",
+  "Layout": "1",
+  "PossibleModifications": [
+    1,
+    9
+  ]
+}

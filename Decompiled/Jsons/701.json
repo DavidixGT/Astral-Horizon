@@ -1,0 +1,19 @@
+{
+  "ItemType": 1,
+  "Id": 975956,
+  "Name": "$Small_Combustion_drive",
+  "DisplayCategory": 4,
+  "Availability": 1,
+  "ComponentStatsId": 975956,
+  "Faction": 555,
+  "Level": 50,
+  "Icon": "engine0",
+  "Color": "#00BBFF",
+  "Layout": "1",
+  "CellType": "5",
+  "PossibleModifications": [
+    1,
+    11,
+    12
+  ]
+}

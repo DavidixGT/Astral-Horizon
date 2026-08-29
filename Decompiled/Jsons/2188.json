@@ -1,0 +1,13 @@
+{
+  "ItemType": 26,
+  "Id": 1021,
+  "Elements": [
+    {
+      "Type": 1,
+      "Image": "Helix1Gun_ball.png",
+      "Color": "#00000000",
+      "GrowthRate": 2.0,
+      "TurnRate": 450.0
+    }
+  ]
+}

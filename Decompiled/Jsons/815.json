@@ -1,0 +1,15 @@
+{
+  "ItemType": 2,
+  "Id": 698464,
+  "DeviceClass": 22,
+  "PassiveEnergyConsumption": 5.0,
+  "Power": 0.3,
+  "Size": 7.0,
+  "Cooldown": 3.0,
+  "Offset": {
+    "x": 0.45,
+    "y": 0.3
+  },
+  "Prefab": 698464,
+  "ControlButtonIcon": "controls_gear"
+}

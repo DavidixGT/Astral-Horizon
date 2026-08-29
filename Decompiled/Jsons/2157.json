@@ -1,0 +1,24 @@
+{
+  "ItemType": 1,
+  "Id": 230230,
+  "Name": "$Bio_beam",
+  "DisplayCategory": 1,
+  "Availability": 2,
+  "ComponentStatsId": 1,
+  "Faction": 16,
+  "Level": 200,
+  "Icon": "259_20251127190244.png",
+  "Layout": "1111",
+  "CellType": "4",
+  "WeaponId": 230230,
+  "AmmunitionId": 230230,
+  "WeaponSlotType": "S",
+  "PossibleModifications": [
+    16,
+    5,
+    1,
+    2,
+    7,
+    6
+  ]
+}

@@ -1,0 +1,27 @@
+{
+  "ItemType": 1,
+  "Id": 657677,
+  "Name": "$PAR",
+  "DisplayCategory": 1,
+  "Availability": 2,
+  "ComponentStatsId": 1,
+  "Faction": 555,
+  "Level": 90,
+  "Icon": "missile2",
+  "Color": "#00A6FF",
+  "Layout": "1111",
+  "CellType": "4",
+  "WeaponId": 657677,
+  "AmmunitionId": 657677,
+  "WeaponSlotType": "M",
+  "PossibleModifications": [
+    13,
+    7,
+    1,
+    8,
+    2,
+    5,
+    16,
+    6
+  ]
+}

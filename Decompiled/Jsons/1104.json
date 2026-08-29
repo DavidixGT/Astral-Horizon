@@ -1,0 +1,67 @@
+{
+  "ItemType": 6,
+  "Id": 4658525,
+  "Name": "Overload",
+  "Faction": 555,
+  "IconImage": "BF_cruiser.png",
+  "IconScale": 1.0,
+  "ModelImage": "BF_cruiser.png",
+  "ModelScale": 1.5,
+  "EngineColor": "#1685E8",
+  "Engines": [
+    {
+      "Position": {
+        "x": -0.27
+      },
+      "Size": 0.4
+    }
+  ],
+  "Layout": "0000000000000000000000000000000000004411114400000001443333441000001344222244310001334422224433101333222222223331133222222222233144322222222223444432222222222344033222222222233000055555555550000005555555555000000000555500000000000005500000000000000000000000",
+  "Barrels": [
+    {
+      "Position": {
+        "x": 0.533333361,
+        "y": 0.4
+      },
+      "AutoAimingArc": 20.0,
+      "RotationSpeed": 90.0
+    },
+    {
+      "Position": {
+        "x": 0.533333361,
+        "y": -0.4
+      },
+      "AutoAimingArc": 20.0,
+      "RotationSpeed": 90.0
+    },
+    {
+      "Position": {
+        "x": -0.13333334,
+        "y": 0.933333337
+      },
+      "Rotation": 45.0,
+      "AutoAimingArc": 90.0,
+      "RotationSpeed": 90.0,
+      "WeaponClass": "M"
+    },
+    {
+      "Position": {
+        "x": -0.13333334,
+        "y": -0.933333337
+      },
+      "Rotation": -45.0,
+      "AutoAimingArc": 90.0,
+      "RotationSpeed": 90.0,
+      "WeaponClass": "M",
+      "Image": "turret",
+      "Size": 0.05
+    }
+  ],
+  "Features": {
+    "EnergyResistance": 0.5,
+    "ShipWeightBonus": -0.3,
+    "EquipmentWeightBonus": -0.3,
+    "VelocityBonus": 0.2,
+    "TurnRateBonus": 0.2
+  }
+}

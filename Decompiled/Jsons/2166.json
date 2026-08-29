@@ -1,0 +1,28 @@
+{
+  "ItemType": 1,
+  "Id": 98676837,
+  "Name": "$Concetrated_bio_plasma_weapon",
+  "DisplayCategory": 1,
+  "Availability": 2,
+  "ComponentStatsId": 1,
+  "Faction": 16,
+  "Level": 350,
+  "Icon": "263_20251128103716.png",
+  "Layout": "0110011001100110",
+  "CellType": "4",
+  "WeaponId": 98676837,
+  "AmmunitionId": 869843,
+  "WeaponSlotType": "S",
+  "PossibleModifications": [
+    6,
+    16,
+    5,
+    14,
+    1,
+    10,
+    7,
+    2,
+    8,
+    13
+  ]
+}

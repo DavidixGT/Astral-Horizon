@@ -1,0 +1,38 @@
+{
+  "ItemType": 112,
+  "MainMenuMusic": [
+    {
+      "Audio": "dying_light_02. Horizon"
+    },
+    {
+      "Audio": "Akira_Yamaoka_-_Ringing_of_Chaos_Bells__mp3.pm_"
+    }
+  ],
+  "GalaxyMapMusic": [
+    {
+      "Audio": "Fishcracks_-_Lights_Out_Kaiju_Paradise_OST__SkySound.cc_"
+    }
+  ],
+  "CombatMusic": [
+    {
+      "Audio": "succubus"
+    },
+    {
+      "Audio": "SKAI_ISYOURGOD_-_Karma_Code_(SkySound.cc)"
+    },
+    {
+      "Audio": "Ambien1"
+    },
+    {
+      "Audio": "chronos-by-alexander-nakarada-_1_"
+    }
+  ],
+  "ExplorationMusic": [
+    {
+      "Audio": "Kevin-MacLeod-It-Is-Lost-_Dark_"
+    },
+    {
+      "Audio": "Jmilton, Wxvey — C4 FUNK (www.lightaudio.ru)"
+    }
+  ]
+}

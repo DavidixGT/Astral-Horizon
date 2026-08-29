@@ -1,0 +1,14 @@
+{
+  "ItemType": 3,
+  "Id": 87644695,
+  "WeaponClass": 4,
+  "FireRate": 1.3,
+  "Spread": 0.05,
+  "Magazine": 2,
+  "ActivationType": 1,
+  "ShotSound": "Fire",
+  "ShotEffectPrefab": "FlashAdditive",
+  "VisualEffect": 1,
+  "EffectSize": 0.5,
+  "ControlButtonIcon": "controls_shot"
+}

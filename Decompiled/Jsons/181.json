@@ -1,0 +1,15 @@
+{
+  "ItemType": 26,
+  "Id": 5868464,
+  "Elements": [
+    {
+      "Type": 9,
+      "Image": "287_20251202184529.png",
+      "Color": "#ffffff",
+      "Size": 1.001,
+      "TurnRate": 5.0,
+      "Lifetime": 1000.0,
+      "ParticleSize": 0.001
+    }
+  ]
+}

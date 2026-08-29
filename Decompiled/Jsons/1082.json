@@ -1,0 +1,140 @@
+{
+  "ItemType": 108,
+  "Codes": [
+    {
+      "Code": 190812,
+      "Loot": {
+        "Type": 21,
+        "Items": [
+          {
+            "Loot": {
+              "Type": 41,
+              "MinAmount": 999999999,
+              "MaxAmount": 999999999,
+              "Factions": {
+                "Type": 1,
+                "List": [
+                  1212
+                ]
+              }
+            }
+          },
+          {
+            "Loot": {
+              "Type": 41,
+              "MinAmount": 999999999,
+              "MaxAmount": 999999999,
+              "Factions": {
+                "Type": 1,
+                "List": [
+                  183
+                ]
+              }
+            }
+          },
+          {
+            "Loot": {
+              "Type": 41,
+              "MinAmount": 999999999,
+              "MaxAmount": 999999999,
+              "Factions": {
+                "Type": 1,
+                "List": [
+                  50
+                ]
+              }
+            }
+          },
+          {
+            "Loot": {
+              "Type": 41,
+              "MinAmount": 999999999,
+              "MaxAmount": 999999999,
+              "Factions": {
+                "Type": 1,
+                "List": [
+                  555
+                ]
+              }
+            }
+          },
+          {
+            "Loot": {
+              "Type": 41,
+              "MinAmount": 999999999,
+              "MaxAmount": 999999999,
+              "Factions": {
+                "List": [
+                  50
+                ]
+              }
+            }
+          }
+        ]
+      }
+    },
+    {
+      "Code": 190813,
+      "Loot": {
+        "Type": 35,
+        "ItemId": 65489,
+        "MinAmount": 30000,
+        "MaxAmount": 30000
+      }
+    },
+    {
+      "Code": 190814,
+      "Loot": {
+        "Type": 41,
+        "MinAmount": 999999999,
+        "MaxAmount": 999999999,
+        "Factions": {
+          "Type": 1,
+          "List": [
+            555
+          ]
+        }
+      }
+    },
+    {
+      "Code": 190815,
+      "Loot": {
+        "Type": 45,
+        "ItemId": 45546,
+        "MinAmount": 1000,
+        "MaxAmount": 1000
+      }
+    },
+    {
+      "Code": 190816,
+      "Loot": {
+        "Type": 45,
+        "ItemId": 45545,
+        "MinAmount": 212,
+        "MaxAmount": 2121
+      }
+    },
+    {
+      "Code": 190811,
+      "Loot": {
+        "Type": 31,
+        "ItemId": 93595043
+      }
+    },
+    {
+      "Code": 190817,
+      "Loot": {
+        "Type": 41,
+        "MinAmount": 999999999,
+        "MaxAmount": 999999999,
+        "Factions": {
+          "Type": 1,
+          "List": [
+            1212
+          ]
+        }
+      }
+    }
+  ],
+  "EnableDebugConsole": true
+}

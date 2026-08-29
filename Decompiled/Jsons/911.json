@@ -1,0 +1,14 @@
+{
+  "ItemType": 29,
+  "Id": 939393,
+  "Type": 1,
+  "Image1": "devourer_turret",
+  "Image2": "devourer_turret",
+  "ImageScale": 0.8,
+  "ImageOffset": 0.5,
+  "Length": 0.1,
+  "Offset1": 0.1,
+  "Offset2": 0.1,
+  "Angle1": 180.0,
+  "Angle2": 180.0
+}

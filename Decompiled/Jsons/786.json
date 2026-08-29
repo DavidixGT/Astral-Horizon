@@ -1,0 +1,17 @@
+{
+  "ItemType": 1,
+  "Id": 894394,
+  "Name": "$Small_Purge_battery",
+  "DisplayCategory": 3,
+  "Availability": 1,
+  "ComponentStatsId": 894394,
+  "Faction": 555,
+  "Level": 60,
+  "Icon": "335_20251217120049.png",
+  "Layout": "1",
+  "CellType": "3",
+  "PossibleModifications": [
+    1,
+    9
+  ]
+}

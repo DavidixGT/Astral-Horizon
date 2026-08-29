@@ -1,0 +1,18 @@
+{
+  "ItemType": 1,
+  "Id": 9999884,
+  "Name": "$Large_zex_armor",
+  "DisplayCategory": 2,
+  "Availability": 3,
+  "ComponentStatsId": 9999884,
+  "Faction": 183,
+  "Level": 240,
+  "Icon": "246.png",
+  "Layout": "111111111",
+  "CellType": "3",
+  "PossibleModifications": [
+    10,
+    1,
+    3
+  ]
+}

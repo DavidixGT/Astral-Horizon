@@ -1,0 +1,19 @@
+{
+  "ItemType": 1,
+  "Id": 65467,
+  "Name": "$Combustion_core",
+  "DisplayCategory": 3,
+  "Availability": 1,
+  "ComponentStatsId": 65467,
+  "Level": 4000,
+  "Icon": "210_20251112103517.png",
+  "Color": "#587BA6",
+  "Layout": "0000",
+  "CellType": "\u0000",
+  "PossibleModifications": [
+    9,
+    4,
+    12,
+    11
+  ]
+}

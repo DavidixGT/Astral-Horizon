@@ -1,0 +1,24 @@
+{
+  "ItemType": 4,
+  "Id": 9166565,
+  "AmmunitionClass": 30,
+  "DamageType": 2,
+  "Impulse": 0.05,
+  "Recoil": 0.01,
+  "Size": 0.4,
+  "InitialPosition": {
+    "x": 0.5
+  },
+  "AreaOfEffect": 4.0,
+  "Damage": 4.5,
+  "Range": 35.0,
+  "Velocity": 18.0,
+  "LifeTime": 10.0,
+  "HitPoints": 1,
+  "EnergyCost": 10.0,
+  "CoupledAmmunitionId": 18,
+  "Color": "#FF80FF",
+  "FireSound": "shot_01",
+  "HitSound": "hit_09",
+  "BulletPrefab": "Rocket"
+}

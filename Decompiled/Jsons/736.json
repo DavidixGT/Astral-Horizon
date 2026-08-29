@@ -1,0 +1,22 @@
+{
+  "ItemType": 1,
+  "Id": 585495,
+  "Name": "Фалос",
+  "Description": "This was actually destabilization field, but i removed it.",
+  "DisplayCategory": 2,
+  "ComponentStatsId": 585495,
+  "Faction": 555,
+  "Level": 900,
+  "Icon": "354_20251226080153.png",
+  "Color": "#FFFFFF",
+  "Layout": "1",
+  "CellType": "2",
+  "Restrictions": {
+    "MaxComponentAmount": 2
+  },
+  "PossibleModifications": [
+    1,
+    2,
+    0
+  ]
+}

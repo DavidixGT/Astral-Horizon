@@ -1,0 +1,21 @@
+{
+  "ItemType": 1,
+  "Id": 69041,
+  "Name": "Drone bay j-32",
+  "DisplayCategory": 5,
+  "ComponentStatsId": 69041,
+  "Icon": "drone0.png",
+  "Color": "#00FF00",
+  "Layout": "0000000000000000",
+  "CellType": "\u0000",
+  "DroneBayId": 69041,
+  "DroneId": 69040,
+  "PossibleModifications": [
+    17,
+    18,
+    19,
+    20,
+    1,
+    2
+  ]
+}

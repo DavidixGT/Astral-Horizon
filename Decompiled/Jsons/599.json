@@ -1,0 +1,17 @@
+{
+  "ItemType": 11,
+  "Id": 65455,
+  "ArmorPoints": 1000000.0,
+  "ArmorRepairRate": 1000000.0,
+  "ArmorRepairCooldownModifier": -1.0,
+  "EnergyPoints": 1000000.0,
+  "EnergyRechargeRate": 1000000.0,
+  "EnergyRechargeCooldownModifier": -5.0,
+  "Weight": -1000000.0,
+  "EnginePower": 200002.1,
+  "TurnRate": 200000.1,
+  "WeaponFireRateModifier": 100.0,
+  "WeaponDamageModifier": 100.0,
+  "WeaponRangeModifier": 100.0,
+  "WeaponEnergyCostModifier": -100.0
+}

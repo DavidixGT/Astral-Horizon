@@ -1,0 +1,17 @@
+{
+  "ItemType": 25,
+  "Id": 365734,
+  "Body": {
+    "Size": 3.2,
+    "Length": 3.2,
+    "ParentVelocityEffect": 0.0,
+    "Lifetime": 1000.0,
+    "BulletPrefab": 5364784
+  },
+  "ImpactType": 2,
+  "Effects": [
+    {
+      "DamageType": 2
+    }
+  ]
+}

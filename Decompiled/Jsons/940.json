@@ -1,0 +1,10 @@
+{
+  "ItemType": 18,
+  "Id": 41,
+  "LevelBonus": 100,
+  "NoRandomShips": true,
+  "SpecificShips": [
+    559999
+  ],
+  "CombatRules": 5
+}

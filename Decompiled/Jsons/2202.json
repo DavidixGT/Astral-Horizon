@@ -1,0 +1,26 @@
+{
+  "ItemType": 1,
+  "Id": 945305,
+  "Name": "$Voltron",
+  "DisplayCategory": 1,
+  "Availability": 3,
+  "ComponentStatsId": 1,
+  "Faction": 555,
+  "Level": 120,
+  "Icon": "torpedo4",
+  "Color": "#474747",
+  "Layout": "0111001110011100111001110",
+  "CellType": "4",
+  "WeaponId": 945305,
+  "AmmunitionId": 945305,
+  "WeaponSlotType": "M",
+  "PossibleModifications": [
+    6,
+    16,
+    5,
+    1,
+    7,
+    8,
+    2
+  ]
+}

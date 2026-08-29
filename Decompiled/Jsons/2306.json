@@ -1,0 +1,16 @@
+{
+  "ItemType": 4,
+  "Id": 49494,
+  "AmmunitionClass": 13,
+  "DamageType": 2,
+  "Size": 1.4,
+  "AreaOfEffect": 9.0,
+  "Damage": 40.0,
+  "Range": 1.0,
+  "Velocity": 1.0,
+  "LifeTime": 2.0,
+  "EnergyCost": 6.0,
+  "CoupledAmmunitionId": 393933,
+  "FireSound": "*flux_02",
+  "BulletPrefab": "EnergyField2"
+}

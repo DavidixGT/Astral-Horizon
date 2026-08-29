@@ -1,0 +1,25 @@
+{
+  "ItemType": 1,
+  "Id": 37343,
+  "Name": "$PAU",
+  "DisplayCategory": 1,
+  "Availability": 2,
+  "ComponentStatsId": 1,
+  "Faction": 555,
+  "Level": 120,
+  "Icon": "Acc.png",
+  "Layout": "110110110",
+  "CellType": "4",
+  "WeaponId": 37343,
+  "AmmunitionId": 37343,
+  "WeaponSlotType": "C",
+  "PossibleModifications": [
+    5,
+    16,
+    1,
+    8,
+    7,
+    2,
+    13
+  ]
+}

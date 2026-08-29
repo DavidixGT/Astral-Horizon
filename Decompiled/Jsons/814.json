@@ -1,0 +1,23 @@
+{
+  "ItemType": 1,
+  "Id": 8396383,
+  "Name": "$Tail_systemslime",
+  "DisplayCategory": 6,
+  "Availability": 2,
+  "ComponentStatsId": 1,
+  "Faction": 16,
+  "Level": 300,
+  "Icon": "jammer",
+  "Color": "#00FF00",
+  "Layout": "1",
+  "CellType": "5",
+  "DeviceId": 698464,
+  "Restrictions": {
+    "NotForMechanicShips": true,
+    "MaxComponentAmount": 2
+  },
+  "PossibleModifications": [
+    1,
+    4
+  ]
+}

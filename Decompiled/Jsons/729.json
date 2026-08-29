@@ -1,0 +1,17 @@
+{
+  "ItemType": 1,
+  "Id": 789434893,
+  "Name": "$180DegreeTargetingSystem",
+  "DisplayCategory": 6,
+  "Availability": 3,
+  "ComponentStatsId": 789434893,
+  "Level": 70,
+  "Icon": "TargetingUnit",
+  "Color": "#5D85A1",
+  "Layout": "1",
+  "CellType": "4",
+  "PossibleModifications": [
+    1,
+    2
+  ]
+}

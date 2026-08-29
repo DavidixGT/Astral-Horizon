@@ -1,0 +1,81 @@
+{
+  "ItemType": 6,
+  "Id": 1,
+  "SizeClass": 4,
+  "Name": "$f0_Flagship",
+  "Faction": 7,
+  "IconImage": "flagship0",
+  "IconScale": 1.2,
+  "ModelImage": "flagship0",
+  "ModelScale": 6.3,
+  "EngineColor": "#20FFFFFF",
+  "Engines": [
+    {
+      "Position": {
+        "x": -0.88
+      },
+      "Size": 0.3
+    }
+  ],
+  "Layout": "000004041111140000000000004041111140440000004404041111140440000004404141331141440000004414143333341440000004414133333331440000004411322222233114444441133222222223444444441332222222222444444444332222222222333444444332222222222333444111332222222222333310111132222222222333310011133222222223333110001113322222233331110000113333333333311100000011333555553311100000001135555551111000000001155555551100000000000005555550000000000000000555500000000",
+  "Barrels": [
+    {
+      "Position": {
+        "x": 0.9,
+        "y": 0.35
+      },
+      "AutoAimingArc": 20.0,
+      "WeaponClass": "C"
+    },
+    {
+      "Position": {
+        "x": 0.86,
+        "y": -0.31
+      },
+      "WeaponClass": "C"
+    },
+    {
+      "Position": {
+        "x": 0.84,
+        "y": 0.46
+      },
+      "AutoAimingArc": 20.0,
+      "WeaponClass": "C"
+    },
+    {
+      "Position": {
+        "x": 0.72,
+        "y": -0.44
+      },
+      "AutoAimingArc": 20.0,
+      "WeaponClass": "C"
+    },
+    {
+      "Position": {
+        "x": 0.82,
+        "y": 0.57
+      },
+      "AutoAimingArc": 20.0,
+      "WeaponClass": "C"
+    },
+    {
+      "Position": {
+        "x": 0.2,
+        "y": -0.8
+      },
+      "WeaponClass": "M"
+    },
+    {
+      "Position": {
+        "x": 0.2,
+        "y": 0.93
+      },
+      "WeaponClass": "M"
+    }
+  ],
+  "Features": {
+    "EnergyResistance": 0.5,
+    "KineticResistance": 1.0,
+    "HeatResistance": 0.5
+  }
+}

@@ -1,0 +1,9 @@
+{
+  "ItemType": 3,
+  "Id": 58922726,
+  "FireRate": 0.2,
+  "ActivationType": 1,
+  "ShotSound": "_cloak_romulan",
+  "ShotEffectPrefab": "FlashAdditive",
+  "ControlButtonIcon": "controls_shot"
+}

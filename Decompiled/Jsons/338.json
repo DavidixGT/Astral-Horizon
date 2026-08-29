@@ -1,0 +1,23 @@
+{
+  "ItemType": 1,
+  "Id": 19,
+  "Name": "???",
+  "DisplayCategory": 5,
+  "Availability": 2,
+  "ComponentStatsId": 2,
+  "Faction": 2,
+  "Icon": "hangar1.png",
+  "Color": "#666666",
+  "Layout": "0000000000000000000000000",
+  "CellType": "1",
+  "DroneBayId": 4,
+  "DroneId": 139,
+  "PossibleModifications": [
+    17,
+    18,
+    19,
+    20,
+    1,
+    2
+  ]
+}

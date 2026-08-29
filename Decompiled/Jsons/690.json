@@ -1,0 +1,19 @@
+{
+  "ItemType": 1,
+  "Id": 68393983,
+  "Name": "$Small_Bio_engine",
+  "DisplayCategory": 4,
+  "Availability": 2,
+  "ComponentStatsId": 68393983,
+  "Faction": 16,
+  "Level": 200,
+  "Icon": "264_20251128112018.png",
+  "Layout": "1",
+  "CellType": "5",
+  "PossibleModifications": [
+    1,
+    2,
+    10,
+    11
+  ]
+}
